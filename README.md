@@ -16,7 +16,7 @@ compare and visualize structural models.
 
 - **[Structural Model Version Control](https://github.com/cbastianM/structural-model-version-control)**: compare model revisions and see changes in 3D.
 - **[JSAF Auditor](https://github.com/cbastianM/jsaf-auditor)**: audit and visualize structural analysis models.
-- **[Matrix Truss Solver](https://github.com/cbastianM/academic-structural-analysis)**: truss analysis with the matrix stiffness method.
+- **[Matrix Structural Solver](https://github.com/cbastianM/academic-structural-analysis)**: beam and truss analysis with the matrix stiffness method.
 - **[Hydraulic Design, RAS 2017](https://github.com/cbastianM/ras-2017-hydraulic-design)**: design tool based on Colombia's water and sanitation code.
 
 ## Toolbox
