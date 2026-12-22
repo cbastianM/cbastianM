@@ -7,6 +7,7 @@ compare and visualize structural models.
 
 ## BIM projects
 
+- **[Smart Foundation](https://github.com/cbastianM/smart-foundation)**: web app for shallow foundation design with 3D views; exports to Revit through [Revit Foundation Detailing](https://github.com/cbastianM/revit-foundation-detailing).
 - **[Revit AI Agent](https://github.com/cbastianM/revit-ai-agent)**: chat panel inside Revit where an AI agent queries and edits the model through the Revit API.
 - **[Revit Foundation Detailing](https://github.com/cbastianM/revit-foundation-detailing)**: generates footing families, types and instances with geotechnical data from JSON.
 - **[AutoCAD to Revit Structural Import](https://github.com/cbastianM/autocad-to-revit-structural-import)**: turns a 2D drawing into a structural model.
@@ -26,7 +27,10 @@ compare and visualize structural models.
 - **[Geotech Practice Platform](https://github.com/cbastianM/geotech-practice-platform)**: parameterized exercises on piles, slopes and earth pressure.
 - **[Geotech Slide Studio](https://github.com/cbastianM/geotech-slide-studio)**: teaching slides with AI, parametric drawings and PowerPoint export.
 - **[Foundation Case Simulator](https://github.com/cbastianM/foundation-case-simulator)**: decision-making simulation for a foundation design course.
+- **[Foundation Practice Drills](https://github.com/cbastianM/foundation-practice-drills)**: timed exercises on bearing capacity and settlement.
+- **[Geotech Video Library](https://github.com/cbastianM/geotech-video-library)**: video classes organized by course and topic.
+- **[GeoPets](https://github.com/cbastianM/geopets-study-game)**: gamified course companion.
 
 ## Toolbox
 
-C# · .NET · Revit API · AutoCAD API · Autodesk Platform Services · Python · Streamlit · Plotly · pandas · JavaScript · Firebase · OpenSeesPy · MapLibre · Node.js
+C# · .NET · Revit API · AutoCAD API · Autodesk Platform Services · Python · FastAPI · Streamlit · Plotly · pandas · JavaScript · three.js · Firebase · OpenSeesPy · MapLibre · Node.js
