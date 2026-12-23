@@ -11,7 +11,7 @@ compare and visualize structural models.
 - **[Revit AI Agent](https://github.com/cbastianM/revit-ai-agent)**: chat panel inside Revit where an AI agent queries and edits the model through the Revit API.
 - **[Revit Foundation Detailing](https://github.com/cbastianM/revit-foundation-detailing)**: generates footing families, types and instances with geotechnical data from JSON.
 - **[AutoCAD to Revit Structural Import](https://github.com/cbastianM/autocad-to-revit-structural-import)**: turns a 2D drawing into a structural model.
-- **[RVT Viewer](https://github.com/cbastianM/rvt-viewer-aps)**: desktop viewer for Revit models using Autodesk Platform Services.
+- **[RVT Viewer](https://github.com/cbastianM/rvt-viewer-aps)**: desktop viewer for Revit models using Autodesk Platform Services; also converts RVT files to IFC.
 - **[GeoBIM Soil Zoning](https://github.com/cbastianM/geobim-soil-zoning)**: 3D map of a campus and its subsoil with borehole profiles and IDW estimates.
 
 ## Structural engineering tools
